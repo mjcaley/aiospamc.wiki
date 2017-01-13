@@ -1,0 +1,1 @@
+* Strong exceptions for responses
